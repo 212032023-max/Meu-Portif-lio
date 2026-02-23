@@ -1,0 +1,202 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= ESTRUTURA GLOBAL ================= */
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+main {
+    flex: 1;
+    margin: 60px 0;
+    font-size: 18px;
+    color: #555;
+}
+
+/* ================= HEADER ================= */
+header {
+    background-color: #080b13;
+    color: white;
+    padding: 30px;
+}
+
+h1 {
+    margin-bottom: 25px;
+    text-decoration: underline;
+}
+
+/* ================= NAV ================= */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background-color: #080b13;
+    color: white;
+    padding: 20px;
+}
+
+/* ================= TÍTULOS ================= */
+h2 {
+    background-color: #080b13;
+    text-decoration: underline;
+    margin-bottom: 20px;
+}
+
+main h2 {
+    display: inline-block;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+h3 {
+    margin-top: 20px;
+    color: black;
+    text-align: center;
+}
+
+/* ================= BOTÕES ================= */
+
+button,
+main a {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #1e3a8a;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover,
+main a:hover {
+    background-color: #16306b;
+}
+
+/* ================= IMAGEM INDEX ================= */
+#imagemContainer img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ================= LINHA DECORATIVA ================= */
+.linha {
+    width: 50%;
+    height: 3px;
+    background: linear-gradient(to right, #080b13, black);
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+/* ================= CARD CONTATO ================= */
+.contato-card {
+    background-color: white;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contato-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.contato-item img {
+    width: 30px;
+    height: 30px;
+}
+
+.contato-item a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+.contato-item a:hover {
+    text-decoration: underline;
+}
+
+/* ================= CARD CADASTRO ================= */
+.cadastro-card {
+    background-color: white;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.cadastro-card h2 {
+    text-align: center;
+}
+
+/* ================= FORMULÁRIO ================= */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select {
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+.contato-item a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #eef2ff; /* azul bem claro */
+    color: #1e3a8a; /* texto azul escuro */
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #c7d2fe;
+    transition: 0.3s;
+}
+
+.contato-item a:hover {
+    background-color: #1e3a8a;
+    color: white;
+}
