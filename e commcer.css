@@ -1,0 +1,9 @@
+/* style.css */
+.card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.card:hover { shadow: 0 4px 8px rgba(0,0,0,0.2); }
